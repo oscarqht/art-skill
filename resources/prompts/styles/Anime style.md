@@ -1,0 +1,1 @@
+Minimalistic extreme sketchy Japanese anime watercolour illustration style, like a child’s hand drawing doodle, use large empty blanks to fill the background, character postures and expressions should be dramatic and exaggerated.

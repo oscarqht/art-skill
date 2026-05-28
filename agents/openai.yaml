@@ -1,0 +1,4 @@
+interface:
+  display_name: "Art Image Generation"
+  short_description: "Consistent character image generation"
+  default_prompt: "Use $art-skill to generate a consistent character illustration from my scene description."
